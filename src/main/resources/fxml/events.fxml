@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.my.ui.EventsController">
+
+    <!-- Верхняя панель с кнопками -->
+    <top>
+        <ToolBar>
+            <Button onAction="#onAdd" text="Добавить"/>
+            <Button onAction="#onEdit" text="Редактировать"/>
+            <Button onAction="#onDelete" text="Удалить"/>
+        </ToolBar>
+    </top>
+
+    <!-- Центр: фильтры + таблица -->
+    <center>
+        <VBox spacing="10">
+            <!-- Фильтры -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <ComboBox fx:id="categoryFilter" promptText="Категория"/>
+                <CheckBox fx:id="importantFilter" text="Только важные"/>
+            </HBox>
+
+            <!-- Таблица событий -->
+            <TableView fx:id="eventsTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="titleCol" prefWidth="170" text="Название"/>
+                    <TableColumn fx:id="startCol" prefWidth="150" text="Начало"/>
+                    <TableColumn fx:id="endCol" prefWidth="150" text="Окончание"/>
+                    <TableColumn fx:id="categoryCol" prefWidth="130" text="Категория"/>
+                    <TableColumn fx:id="importantCol" prefWidth="100" text="Важно"/>
+                    <TableColumn fx:id="descriptionCol" maxWidth="200.0" prefWidth="200" text="Описание"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.Group?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.my.ui.MonthCalendarViewController">
+
+    <StackPane fx:id="container" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+               AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+        <Group fx:id="calendarGroup">
+            <GridPane fx:id="calendarGrid"
+                      hgap="5" vgap="5"
+                      style="-fx-background-color: white; -fx-padding: 10;"/>
+        </Group>
+    </StackPane>
+
+</AnchorPane>

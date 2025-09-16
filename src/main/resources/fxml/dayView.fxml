@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.my.ui.DayCalendarViewController"
+            fitToWidth="true"
+            fitToHeight="true"
+            style="-fx-background: white;">
+
+    <GridPane fx:id="grid"
+              hgap="2" vgap="2"
+              style="-fx-padding: 10; -fx-background-color: white;">
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="200" hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <rowConstraints>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+            <RowConstraints minHeight="40" vgrow="ALWAYS"/>
+        </rowConstraints>
+    </GridPane>
+
+</ScrollPane>

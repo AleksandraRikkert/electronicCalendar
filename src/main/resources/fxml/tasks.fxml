@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.my.ui.TasksController">
+
+    <!-- Верхняя панель с кнопками -->
+    <top>
+        <ToolBar>
+            <Button onAction="#onAdd" text="Добавить"/>
+            <Button onAction="#onEdit" text="Редактировать"/>
+            <Button onAction="#onDelete" text="Удалить"/>
+        </ToolBar>
+    </top>
+
+    <!-- Центр: фильтры + таблица задач -->
+    <center>
+        <VBox spacing="10">
+            <!-- Панель фильтров -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <ComboBox fx:id="priorityFilter" promptText="Приоритет"/>
+                <ComboBox fx:id="categoryFilter" promptText="Категория"/>
+                <CheckBox fx:id="doneFilter" text="Только выполненные"/>
+                <CheckBox fx:id="importantFilter" text="Только важные"/>
+                <CheckBox fx:id="explanatoryFilter" text="Только просроченные"/>
+                <DatePicker fx:id="fromDateFilter" promptText="С даты"/>
+                <DatePicker fx:id="toDateFilter" promptText="По дату"/>
+                <Button onAction="#onClearFilters" text="Сбросить фильтры"/>
+
+            </HBox>
+
+            <!-- Таблица задач -->
+            <TableView fx:id="tasksTable" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="titleCol" prefWidth="170" text="Название"/>
+                    <TableColumn fx:id="priorityCol" prefWidth="90" text="Приоритет"/>
+                    <TableColumn fx:id="categoryCol" prefWidth="130" text="Категория"/>
+                    <TableColumn fx:id="deadlineCol" prefWidth="130" text="Дедлайн"/>
+                    <TableColumn fx:id="doneCol" prefWidth="100" text="Выполнено"/>
+                    <TableColumn fx:id="importantCol" prefWidth="100" text="Важно"/>
+                    <TableColumn fx:id="descriptionCol" maxWidth="200.0" prefWidth="200" text="Описание"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+</BorderPane>
